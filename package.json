@@ -43,7 +43,7 @@
     "js-yaml": "4.1.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.59.1"
+    "@playwright/test": "1.60.0"
   },
   "overrides": {
     "@anthropic-ai/sdk": "^0.81.0"
